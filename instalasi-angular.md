@@ -8,6 +8,20 @@ cara install angular
 
 ![angular](https://user-images.githubusercontent.com/62322621/77819176-5867d480-710b-11ea-9535-8197c62e0080.PNG)
 
+4 <h1> [raihan] </h1>
+<h3>[1800016107]</h3>
+
+<ul>
+<li><a>Praktikum 3</a></li>
+<li><a>Praktikum 4</a></li>
+<li><a>Praktikum 5</a></li>
+<li><a>Praktikum 6</a></li>
+<li><a>Praktikum 7</a></li>
+<li><a>Praktikum 8</a></li>
+<li><a>Praktikum 9</a></li>
+<li><a>Praktikum 10</a></li>
+<ul>
+
 
 
 
