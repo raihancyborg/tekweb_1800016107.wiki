@@ -14,15 +14,16 @@ cara install angular
 <li><a>Praktikum 10</a></li>
 <ul>
 
-2.Buka cmd  atau  yang menggunakan linux atau mac gunakan terminal, bisa juga pake git bash, gunakan cmd atau kepanjanganya disebut Command Prompt.
+cara install angular
+1.Buka cmd  atau  yang menggunakan linux atau mac gunakan terminal, bisa juga pake git bash, gunakan cmd atau kepanjanganya disebut Command Prompt.
 
-3.Selanjutnya kamu ketikan npm install -g @angular/cli 
+2.Selanjutnya kamu ketikan npm install -g @angular/cli 
 
-4 maka akan keluar sebagai berikut:
+3 maka akan keluar sebagai berikut:
 
 ![angular](https://user-images.githubusercontent.com/62322621/77819176-5867d480-710b-11ea-9535-8197c62e0080.PNG)
 
-5.dan akan keluar gambar jika menekan ng -v 
+4.dan akan keluar gambar jika menekan ng -v 
 
 ![angular](https://user-images.githubusercontent.com/62322621/77819602-9adee080-710e-11ea-8e3d-8a30d32fb379.PNG)
 
