@@ -22,7 +22,9 @@ cara install angular
 
 ![angular](https://user-images.githubusercontent.com/62322621/77819176-5867d480-710b-11ea-9535-8197c62e0080.PNG)
 
+5.dan akan keluar gambar jika menekan ng -v 
 
+![angular](https://user-images.githubusercontent.com/62322621/77819602-9adee080-710e-11ea-8e3d-8a30d32fb379.PNG)
 
 
 
