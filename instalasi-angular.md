@@ -1,14 +1,6 @@
 cara install angular
-
-1 .Buka cmd  atau  yang menggunakan linux atau mac gunakan terminal, bisa juga pake git bash, gunakan cmd atau kepanjanganya disebut Command Prompt.
-
-2.Selanjutnya kamu ketikan npm install -g @angular/cli 
-
-3 maka akan keluar sebagai berikut:
-
-![angular](https://user-images.githubusercontent.com/62322621/77819176-5867d480-710b-11ea-9535-8197c62e0080.PNG)
-
-4 <h1> [raihan] </h1>
+1. 
+<h1> [raihan] </h1>
 <h3>[1800016107]</h3>
 
 <ul>
@@ -21,6 +13,16 @@ cara install angular
 <li><a>Praktikum 9</a></li>
 <li><a>Praktikum 10</a></li>
 <ul>
+
+2.Buka cmd  atau  yang menggunakan linux atau mac gunakan terminal, bisa juga pake git bash, gunakan cmd atau kepanjanganya disebut Command Prompt.
+
+3.Selanjutnya kamu ketikan npm install -g @angular/cli 
+
+4 maka akan keluar sebagai berikut:
+
+![angular](https://user-images.githubusercontent.com/62322621/77819176-5867d480-710b-11ea-9535-8197c62e0080.PNG)
+
+
 
 
 
