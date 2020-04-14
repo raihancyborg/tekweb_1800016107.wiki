@@ -56,4 +56,9 @@
 
 ![15](https://user-images.githubusercontent.com/62322621/79172863-213e3680-7e20-11ea-8135-5f8fa01df84d.png)
 
-15.
+15.tambahkan codingan dibawah pada xampp\htdocs\rest-api\application\config\database.php
+
+![16](https://user-images.githubusercontent.com/62322621/79173101-ce18b380-7e20-11ea-9f4e-c7ea05f1a946.png)
+
+16.xampp\htdocs\rest-api\application\controllers\api.php tambahkan juga code seperti dibawah
+
