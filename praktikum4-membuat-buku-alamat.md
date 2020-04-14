@@ -62,3 +62,21 @@
 
 16.xampp\htdocs\rest-api\application\controllers\api.php tambahkan juga code seperti dibawah
 
+![17](https://user-images.githubusercontent.com/62322621/79173107-d113a400-7e20-11ea-8fc1-0d6cd419c7c5.png)
+
+![18](https://user-images.githubusercontent.com/62322621/79173143-e5f03780-7e20-11ea-96e9-5a650f0ac3a7.png)
+
+17.lalu buatlah database buku_alamat dengan tabel alamat dan sesuaikan kolom seperti ini
+
+![19](https://user-images.githubusercontent.com/62322621/79173752-b17d7b00-7e22-11ea-8afe-cb0ca4398634.png)
+
+18.jalankan perintah ng build --base-href ./ dan pindahkan folder dist ke xampp/htdocs, ubah nama folder dist menjadi buku-alamat agar bisa dijalan dibrowser
+
+![20](https://user-images.githubusercontent.com/62322621/79173897-2a7cd280-7e23-11ea-8869-46955d0725dd.png)
+
+![21](https://user-images.githubusercontent.com/62322621/79173904-3072b380-7e23-11ea-9ac7-6529969b9306.png)
+
+19.hasil network pada browser
+
+![22](https://user-images.githubusercontent.com/62322621/79173914-35376780-7e23-11ea-8f9e-beb243d46ede.png)
+
