@@ -35,7 +35,25 @@
 9.lalu buat juga folder detail-alamat dengan perintah ng g c detail-alamat dan pada detail-alamat.component.ts masukan coding seperti ini
 
 ![10](https://user-images.githubusercontent.com/62322621/79172613-644bda00-7e1f-11ea-8caf-f33805dedff9.png)
+
+10.pada detail-alamat.component.html kita isikan seperti dibawah
+
+![11](https://user-images.githubusercontent.com/62322621/79172825-010e7780-7e20-11ea-8681-a377f0968ef1.png)
+
+11.buat juga dialog-konfirmasi dengan perintah ng g c dialog-konfirmasi dan pada dialog-konfirmasi.component.ts kita isikan seperti ini
+
+![12](https://user-images.githubusercontent.com/62322621/79172836-07045880-7e20-11ea-8ba2-7392d31bf5ee.png)
  
+12.dialog-konfirmasi.html
 
+![13](https://user-images.githubusercontent.com/62322621/79172841-0a97df80-7e20-11ea-9917-a797620fa533.png)
 
+13.lalu download folder https://github.com/faridsurya/restapi_codeigniter3 setelah itu extract pada xampp/htdocs dan ubah nama folder extract menjadi rest-api
 
+![14](https://user-images.githubusercontent.com/62322621/79172847-0d92d000-7e20-11ea-8182-684e11ec2690.png)
+
+14.selanjutnya buat api.service.ts dengan perinta ng g service api lalu codingan dibawah diisikan pada api.service.ts
+
+![15](https://user-images.githubusercontent.com/62322621/79172863-213e3680-7e20-11ea-8135-5f8fa01df84d.png)
+
+15.
