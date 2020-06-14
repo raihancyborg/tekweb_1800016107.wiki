@@ -76,3 +76,13 @@ dan gambarnya dibrowser akan seperti ini :
 maka output dibrowser akan seperti ini:
 
 ![rou](https://user-images.githubusercontent.com/62322621/84597518-a086cf80-ae8e-11ea-93cd-a5bc2a09f6b8.PNG)
+
+hubungkan html dengan php masukan biodata mhs
+
+![rey](https://user-images.githubusercontent.com/62322621/84597379-d9727480-ae8d-11ea-9b64-10ac876f92f5.PNG)
+
+kemudian kirim maka akan terhubung ke file php:
+
+![rou](https://user-images.githubusercontent.com/62322621/84597518-a086cf80-ae8e-11ea-93cd-a5bc2a09f6b8.PNG)
+
+
