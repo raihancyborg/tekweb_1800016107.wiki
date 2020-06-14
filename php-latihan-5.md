@@ -32,6 +32,8 @@ Program Studi :
 
 dan gambarnya dibrowser akan seperti ini :
 
+![rey](https://user-images.githubusercontent.com/62322621/84597379-d9727480-ae8d-11ea-9b64-10ac876f92f5.PNG)
+
 
 
 3.kemudian buatlah file php nya kodenya:
@@ -42,14 +44,6 @@ dan gambarnya dibrowser akan seperti ini :
 </head>
 
 <body>
-<b><center>Muhammad Alrizki</center></b>
-<b><center>1800016139</center></b>
-<BR> 
-<b><center>TEKWEB LANJUT KELAS B </center></b>
-<b><center>PRAKTIKUM TEKWEB F</center>
-<BR>
-<BR>
-
 
 <table border="1" align="center">
 <tr>
@@ -79,3 +73,6 @@ dan gambarnya dibrowser akan seperti ini :
 </body>
 </html>
 
+maka output dibrowser akan seperti ini:
+
+![rou](https://user-images.githubusercontent.com/62322621/84597518-a086cf80-ae8e-11ea-93cd-a5bc2a09f6b8.PNG)
