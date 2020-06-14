@@ -8,13 +8,7 @@ langkah membuat biodata mahasiswa
 
 <html>
 <body>
-<b><center>Muhammad Alrizki</center></b>
-<b><center>(1800016139)</center></b>
-<BR> 
-<b><center>TEKWEB LANJUT KELAS B </center></b>
-<b><center>PRAKTIKUM TEKWEB E</center>
-<BR>
-<BR>
+
 <FORM ACTION ="output.php" method="POST">
 NIM : <INPUT TYPE=TEXT NAME="NIM"> <BR> <BR>
 Nama : <INPUT TYPE=TEXT NAME="NAMA"> <BR> <BR>
@@ -35,6 +29,10 @@ Program Studi :
 </FORM>
 </body>
 </html>
+
+dan gambarnya dibrowser akan seperti ini :
+
+
 
 3.kemudian buatlah file php nya kodenya:
 
