@@ -1,4 +1,4 @@
-langkah membuat biodata mahasiswa
+A.langkah membuat biodata mahasiswa
 
 1.aktifkan xampp terlebih dahulu
 
@@ -95,9 +95,12 @@ maka output dibrowser akan seperti ini:
 
 
 
-biodata ke dua:
+B.biodata ke dua:
 
 1.tuliskan kode html denga format formmhs.html dan save
+
+![rihan](https://user-images.githubusercontent.com/62322621/84635348-4d0f9280-af1d-11ea-8929-0cf8fe956738.PNG)
+
 
 <html>
 <body>
@@ -137,6 +140,10 @@ maka outputnya akan seperti ini:
 ![roi](https://user-images.githubusercontent.com/62322621/84597845-ce6d1380-ae90-11ea-859b-116d5bd5c0d1.PNG)
 
 2.untuk form php tulis kode dan save:
+
+![syah](https://user-images.githubusercontent.com/62322621/84635366-51d44680-af1d-11ea-827f-0dbdc32ae884.PNG)
+![syahh](https://user-images.githubusercontent.com/62322621/84635392-5862be00-af1d-11ea-8cde-955d907195a2.PNG)
+
 
 <html>
 <body>
