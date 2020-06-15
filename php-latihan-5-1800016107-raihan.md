@@ -6,6 +6,10 @@ langkah membuat biodata mahasiswa
 
 2 tuliskan kode html untuk mhs.html dan save
 
+![yuf](https://user-images.githubusercontent.com/62322621/84634480-14bb8480-af1c-11ea-9a4b-47a0d7774878.PNG)
+
+
+
 <html>
 <body>
 
@@ -30,6 +34,7 @@ Program Studi :
 </body>
 </html>
 
+
 dan gambarnya dibrowser akan seperti ini :
 
 ![rey](https://user-images.githubusercontent.com/62322621/84597379-d9727480-ae8d-11ea-9b64-10ac876f92f5.PNG)
@@ -37,6 +42,9 @@ dan gambarnya dibrowser akan seperti ini :
 
 
 3.kemudian buatlah file php nya kodenya:
+
+![dok](https://user-images.githubusercontent.com/62322621/84634515-22710a00-af1c-11ea-8778-f0c790149075.PNG)
+
 
 <html>
 <head>
