@@ -1,4 +1,4 @@
-A.langkah membuat biodata mahasiswa
+A.TUGAS 1 BIODATA
 
 1.aktifkan xampp terlebih dahulu
 
@@ -95,7 +95,7 @@ maka output dibrowser akan seperti ini:
 
 
 
-B.biodata ke dua:
+B.BIODATA 2
 
 1.tuliskan kode html denga format formmhs.html dan save
 
