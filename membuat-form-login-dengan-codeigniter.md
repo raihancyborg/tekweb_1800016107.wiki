@@ -44,14 +44,20 @@
   Buka folder Controller kemudian buat file dengan nama User.php kemudian isi dengan kode berikut.
   ![controller user](https://user-images.githubusercontent.com/62322621/87212382-6d7a1380-c348-11ea-8132-3d14ee14f56e.PNG)
 
-8.uji coba login
+8. coba login
  
+![](https://ahmadsufyan.my.id/formloginci4/4.png)
 
- ![](http://www.dumetschool.com/images/fck/gambaran-tampilan-file-login-&-logout-hasil.JPG)
+
 
 9.jika login gagal akan tampil seperti ini:
 
-  ![](http://www.dumetschool.com/images/fck/gambaran-proses-password&email-bukan-file-login-&-logout-hasil.JPG)
+ ![](https://ahmadsufyan.my.id/formloginci4/3.png)
+
+10.login berhasil
+ 
+![logout](https://user-images.githubusercontent.com/62322621/87212760-77047b00-c34a-11ea-8a08-dc7693dadadc.PNG)
+
 
 
 
