@@ -1,0 +1,35 @@
+1.Sebelumnya buat terlebih dahulu databasenya, bisa menggunakan sqlyog maupun phpmyadmin.
+
+  Untuk membuat database jangan lupa nyalakan web server dalam hal ini kita gunakan xamppp.
+
+  membuat database praktikum kemudian di dalamnya ada tabel user seperti berikut.
+  ![](https://github.com/ahmadsufyan455/form-login-ci4/raw/master/public/asset/1.png)
+
+2. Menghubungkan database dengan project CI 4
+   Untuk menghubungkan database yang dibuat dengan project, sekarang  buka folder project di code editor dan fokus pada folder App disana akan 
+   ada banyak folder yang biasa digunakan adalah Config, Controller, Models, dan Views.
+
+   Kemudian pada folder Config cari Database.php kemudian sesuaikan isinya seperti berikut.
+   ![hubung](https://user-images.githubusercontent.com/62322621/87211869-da3fde80-c345-11ea-96e9-1925fc42859b.PNG)
+
+3.Membuat model
+   membuat sebuah model untuk mengambil data yang ada di database.Buat file baru di dalam folder Models dengan nama M_user.php Kemudian kita isi dengan 
+   kode berikut.
+  ![membuat model](https://user-images.githubusercontent.com/62322621/87211939-3c98df00-c346-11ea-9b2d-3a16bb3c2876.PNG)
+
+  Kode diatas berfungsi untuk mengambil data dari tabel user yang ada di database dan fungsi get_data untuk memfilter field user_email dan user_pass yang akan digunakan sebagai data untuk login.
+
+4.  Membuat controller
+    Selanjutnya masuk ke folder Controller dan buat sebuah file dengan nama Login.php kemudian isi dengan kode berikut.
+   ![controller](https://user-images.githubusercontent.com/62322621/87212095-f728e180-c346-11ea-95fe-12221c008f70.PNG)
+   ![controoler](https://user-images.githubusercontent.com/62322621/87212129-217a9f00-c347-11ea-8797-f3afec8486af.PNG)
+  berfungsi untuk menampilkan halaman user_form untuk melakukan login. Kemudian fungsi login_action berfungsi untuk memfilter inputan user, jika benar 
+  maka redirect ke halaman user, jika salah maka tetap di halaman login dan menampilkan pesan warning bahwa email/password salah.
+
+5.Membuat view user form
+  membuat sebuah view baru untuk form login. Buka folder Views dan buat file dengan nama user_form dan isi dengan kode untuk membuat form berikut.
+  ![view user](https://user-images.githubusercontent.com/62322621/87212190-7f0eeb80-c347-11ea-9975-25fbb385943b.PNG)
+  ![view user 2](https://user-images.githubusercontent.com/62322621/87212199-88985380-c347-11ea-8bfb-11eca018459e.PNG)
+ 
+
+
