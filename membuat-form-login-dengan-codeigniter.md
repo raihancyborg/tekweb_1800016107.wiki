@@ -45,9 +45,12 @@
   ![controller user](https://user-images.githubusercontent.com/62322621/87212382-6d7a1380-c348-11ea-8132-3d14ee14f56e.PNG)
 
 8.uji coba login
-  ![](http://www.dumetschool.com/images/fck/gambaran-tampilan-file-login-&-logout-hasil.JPG)
+ 
+
+ ![](http://www.dumetschool.com/images/fck/gambaran-tampilan-file-login-&-logout-hasil.JPG)
 
 9.jika login gagal akan tampil seperti ini:
+
   ![](http://www.dumetschool.com/images/fck/gambaran-proses-password&email-bukan-file-login-&-logout-hasil.JPG)
 
 
