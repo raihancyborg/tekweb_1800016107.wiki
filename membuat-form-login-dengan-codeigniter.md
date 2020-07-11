@@ -28,8 +28,30 @@
 
 5.Membuat view user form
   membuat sebuah view baru untuk form login. Buka folder Views dan buat file dengan nama user_form dan isi dengan kode untuk membuat form berikut.
-  ![view user](https://user-images.githubusercontent.com/62322621/87212190-7f0eeb80-c347-11ea-9975-25fbb385943b.PNG)
-  ![view user 2](https://user-images.githubusercontent.com/62322621/87212199-88985380-c347-11ea-8bfb-11eca018459e.PNG)
+ ![user form](https://user-images.githubusercontent.com/62322621/87212283-ef1d7180-c347-11ea-98a7-7b3169c734f4.PNG)
+ ![user form 2](https://user-images.githubusercontent.com/62322621/87212290-f6447f80-c347-11ea-8d8d-8ad2acd1cb28.PNG)
+
+6.Membuat view user
  
+ buat view untuk user ketika berhasil login.
+ Buat file baru di folder Views dengan nama user_view isi dengan kode berikut.
+ ![view user](https://user-images.githubusercontent.com/62322621/87212190-7f0eeb80-c347-11ea-9975-25fbb385943b.PNG)
+ ![view user 2](https://user-images.githubusercontent.com/62322621/87212199-88985380-c347-11ea-8bfb-11eca018459e.PNG)
+
+7. Membuat controller user
+  Untuk menampilkan user view ketika login berhasil maka kita memerlukan controller.
+
+  Buka folder Controller kemudian buat file dengan nama User.php kemudian isi dengan kode berikut.
+  ![controller user](https://user-images.githubusercontent.com/62322621/87212382-6d7a1380-c348-11ea-8132-3d14ee14f56e.PNG)
+
+8.uji coba login
+  ![](http://www.dumetschool.com/images/fck/gambaran-tampilan-file-login-&-logout-hasil.JPG)
+
+9.jika login gagal akan tampil seperti ini:
+  ![](http://www.dumetschool.com/images/fck/gambaran-proses-password&email-bukan-file-login-&-logout-hasil.JPG)
+
+
+
+
 
 
