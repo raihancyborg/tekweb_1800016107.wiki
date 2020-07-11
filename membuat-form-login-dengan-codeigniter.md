@@ -46,13 +46,15 @@
 
 8. coba login
  
-![](https://ahmadsufyan.my.id/formloginci4/4.png)
+![login](https://user-images.githubusercontent.com/62322621/87212997-d747ec80-c34b-11ea-96cd-509cedc2bd9a.PNG)
 
 
 
 9.jika login gagal akan tampil seperti ini:
 
- ![](https://ahmadsufyan.my.id/formloginci4/3.png)
+ ![logi slalah](https://user-images.githubusercontent.com/62322621/87213006-ea5abc80-c34b-11ea-8769-43cf524891fe.PNG)
+
+
 
 10.login berhasil
  
